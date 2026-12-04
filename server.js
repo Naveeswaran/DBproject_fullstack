@@ -3,7 +3,7 @@ const morgan=require('morgan')
 const cors=require('cors')
 require('dotenv').config()
 const helmet=require('helmet')
-let globalerrors=require('/middlewares/globalcatches')
+const globalerrors=require('/middlewares/globalcatches')
 const connection=require('./config/db')
 const limiter=require('./middlewares/ratelimit')
 const app=express();
